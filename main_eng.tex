@@ -1,0 +1,108 @@
+\documentclass[12pt,a4paper]{moderncv} % Font sizes: 10, 11, or 12; paper sizes: a4paper, letterpaper, a5paper, legalpaper, executivepaper or landscape; font families: sans or roman
+
+\usepackage{iflang} % to select the language build
+\usepackage[scale=0.90]{geometry} % Reduce document margins
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\ifdefined\eng
+  \usepackage[english]{babel}
+\else
+  \usepackage[italian]{babel}
+\fi
+
+\moderncvstyle{classic} % CV theme - options include: 'casual' (default), 'classic', 'oldstyle' and 'banking'
+\moderncvcolor{black} % CV color - options include: 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
+
+
+
+\setlength{\hintscolumnwidth}{3cm} % Uncomment to change the width of the dates column
+\setlength{\makecvtitlenamewidth}{10cm} % For the 'classic' style, uncomment to adjust the width of the space allocated to your name
+\name{Simone}{Santoro}
+
+\title{PhD Student in AI for Society}
+\address{Via Mascarella 100}{Bologna (BO), CAP: 40126}
+\phone[mobile]{+39 3889784138}
+\email{simone.santoro@phd.unipi.it}
+
+%\photo[80pt][0pt]{images/propic_cropped.jpg} % Add photo here
+
+\begin{document}
+
+
+\makecvtitle
+
+\section{Profile}
+Physics graduate (cum laude) and first-year PhD student in the National PhD Program in AI for Society (XLI cycle), coordinated by the University of Pisa and funded by INFN. Background in theoretical and experimental physics, together with hands-on computational experience: programming (mainly Python), implementing and training deep learning models, and running training jobs on HPC clusters, including distributed training. Current research is on medical imaging and AI applied to MRI, in particular diffusion-weighted imaging and image synthesis. Interested in work that brings together physics, AI and healthcare technology.
+
+\section{Education}
+\cventry{2025 - OnGoing}{PhD in AI for Society (XLI Cycle)}{National PhD Program, coordinated by the University of Pisa}{Pisa, IT}{}{
+\begin{itemize}
+    \item Funded by INFN (Istituto Nazionale di Fisica Nucleare)
+    \item Associated with the AIM\_MIA experiment
+\end{itemize}
+}
+\cventry{21-27 June 2026}{SoBigData Summer School: Data Analysis and AI in Sport, Health and Wellbeing}{SoBigData Research Infrastructure, Baratti, IT}{}{}{30 hours}
+\cventry{15-17 June 2026}{Summer School on Artificial Intelligence in Health and Life Sciences}{Campus Bio-Medico University of Rome, Rome, IT}{}{}{}
+\cventry{2023 - 2025}{Master's Degree in Applied Physics}{University of Bologna}{Bologna, IT}{}{
+\begin{itemize}
+    \item Final evaluation: 110/110 cum laude
+    \item Graduated in September 2025
+    \item Thesis title: \emph{Development of new approaches for generating synthetic Diffusion Gradient Directions in Diffusion Tensor Images}
+    \item Relevant Exams: \textit{Image Processing, Physics of Medical Imaging, Pattern Recognition, Software and Computing, Physics in Neuroscience and Medicine, Complex Networks}
+\end{itemize}
+}
+\cventry{8-12 July 2024}{Summer School: Physics for a Better Planet}{University of Bologna, Bologna, IT}{}{}{}
+\cventry{2019 - 2023}{Bachelor's Degree in Physics}{University of Bologna}{Bologna, IT}{}{
+\begin{itemize}
+    \item Final evaluation: 101/110
+    \item Thesis Title: \emph{Studio del meccanismo di attenzione nelle reti neurali artificiali tramite self-supervised learning}
+\end{itemize}
+}{}
+\cventry{2013 - 2019}{Diploma}{Scientific High school G. Galilei}{Piedimonte Matese, CE}{}{100/100 Cum Laude}
+
+\section{Working Experience}
+\cventry{A.Y. 2025/2026}{Thesis Co-supervisor}{University of Bologna, Department of Physics and Astronomy}{}{}{Co-supervision of a Bachelor's thesis in Physics: \emph{Fast Field Cycling di Risonanza Magnetica Nucleare per lo studio della cartilagine articolare}}
+\cventry{February 2025 - June 2025}{Trainee}{Oxford Centre for Clinical Magnetic Resonance Research (OCMR), OXFORD, United Kingdom.}{}{}{Research activity at OCMR, University of Oxford, focused on diffusion magnetic resonance imaging and the application of artificial intelligence to MRI, for personal training and in preparation for the Master's thesis. }
+\cventry{2023 - 2025}{Math and Physics tutor}{GoStudent Srl}{}{}{Teaching mathematics and physics to high school and undergraduate students}
+\cventry{2023 - 2024}{Physics tutor for Biological Science course}{University of Bologna}{}{}{Winner of a 120 hours tutoring fellowship}
+
+\section{Conferences and Presentations}
+\cventry{18-19 June 2026}{Ital-IA 2026 -- 6th National Conference on Artificial Intelligence (CINI)}{Oral Presentation (Doctoral Consortium)}{Campus Bio-Medico, Rome, IT}{}{\emph{GAN-based synthesis of Diffusion Gradient Directions in Diffusion Tensor Imaging}}
+\cventry{7-11 September 2026}{SIF 2026 -- 112th National Congress of the Società Italiana di Fisica}{Oral Presentation}{University of Florence, Florence, IT}{}{\emph{Image-to-image translation approach for generating Diffusion Gradient Directions in Diffusion Tensor Imaging subsampled acquisitions}}
+\cventry{23-26 September 2026}{6th ECMP 2026 -- European Congress of Medical Physics}{Poster Presentation}{Valencia, ES}{}{\emph{Development of new approaches for generating synthetic Diffusion Gradient Directions in Diffusion Tensor Imaging}}
+\cventry{30 Sept - 3 Oct 2026}{42nd ESMRMB 2026 -- European Society for Magnetic Resonance in Medicine and Biology Annual Meeting}{Poster Presentation}{Girona, ES}{}{\emph{Deep Learning Synthesis of Diffusion Gradient Directions for Accelerated Diffusion Tensor Imaging}}
+\cventry{22-26 June 2026}{8th International Summer School on Physical Sensing and Processing}{Member of the Organizing Committee}{University of Bologna, Bologna, IT}{}{International summer school}
+
+\section{Publications}
+\cventry{2026}{GAN-based synthesis of Diffusion Gradient Directions in Diffusion Tensor Imaging}{Proceedings of Ital-IA 2026: 6th National Conference on Artificial Intelligence (CEUR-WS)}{}{}{\textbf{S. Santoro}, M. Ricchi, L. Brizi, A. Green, J. Eraifej, A. Divanbeighi Zand, C. Testa, J. Grist. \emph{In press}}
+
+\section{Language Skills}
+\cvitem{Italian}{Native language}
+\cvitem{English}{Proficient}
+
+\section{Programming skills}
+\cvitem{Advanced}{Python, MatLab, Tex}
+\cvitem{Intermediate}{Git, GitHub}
+\cvitem{Basic}{C++}
+
+%\section{Awards and Honors}
+%\cvitem{Year}{Award/Honor Name}{Granting Institution}
+
+\section{References}
+\cvitem{Prof. Claudia Testa} {Associate Professor, Department of Physics and Astronomy (DIFA), University of Bologna, \& INFN Bologna, Italy. 
+Email: \texttt{claudia.testa@unibo.it}}
+\cvitem{Prof. James T. Grist} {Associate Professor, Oxford Centre for Clinical Magnetic Resonance Research (OCMR), University of Oxford, UK.
+Email: \texttt{james.grist@cardiov.ox.ac.uk}}
+
+
+\section{Useful links}
+\cvitem{LinkedIn}{https://www.linkedin.com/in/simone-santoro-61a037249}
+\cvitem{GitHub}{https://github.com/SimoneSantoro21}
+
+\textbf{Autorizzo al trattamento dei dati personali contenuti in questo documento ai sensi dell'articolo 13 del D. Lgs. 196/2003.}
+
+\begin{flushright}
+    Bologna, \today
+    \end{flushright}
+
+\end{document}
